@@ -1,0 +1,17 @@
+# Build artifacts
+build/*
+!build/.gitkeep
+
+*.o
+*.obj
+*.a
+*.so
+
+# IDE files
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+*~
